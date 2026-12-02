@@ -1,4 +1,5 @@
 Hi, I'm Brenda Moses Kilevo 👋
+
 Geospatial Technology | Python | Geospatial Data Science | Remote Sensing 
 
 I'm passionate about using geospatial technology, data science and emerging technologies to understand real-world challenges and develop practical solutions.
@@ -8,11 +9,17 @@ I'm continuously developing my technical skills through academic work, independe
 Areas of Interest include:
 
 Geospatial Data Science and Spatial Analytics
+
 Python for Geospatial Data Processing
+
 GIS and Remote Sensing
+
 GeoAI and Machine Learning
+
 Satellite Image Analysis
+
 Earth Observation and Environmental Monitoring
+
 Spatial Modelling and Data Visualization
 
 <!---
